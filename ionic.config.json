@@ -1,0 +1,7 @@
+{
+  "name": "inter-proto",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
