@@ -1,0 +1,47 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>{{ 'APP_TITULO' | translate }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  
+  <div class="hero-container">
+    
+    <ion-icon name="earth-outline" class="hero-icon" color="primary"></ion-icon>
+    
+    <h1 class="hero-title">{{ 'BIENVENIDO' | translate }}</h1>
+    
+    <p class="hero-description">
+      {{ 'EXPLICACION' | translate }}
+    </p>
+
+    <ion-card class="info-card">
+      <ion-list lines="none">
+        <ion-list-header>
+          <ion-label><strong>{{ 'IDIOMAS_SOPORTADOS' | translate }}</strong></ion-label>
+        </ion-list-header>
+        
+        <ion-item>
+          <ion-icon name="language-outline" slot="start"></ion-icon>
+          <ion-label>{{ 'IDIOMAS_LINEA_1' | translate }}</ion-label>
+        </ion-item>
+        
+        <ion-item>
+          <ion-icon name="language-outline" slot="start"></ion-icon>
+          <ion-label>{{ 'IDIOMAS_LINEA_2' | translate }}</ion-label>
+        </ion-item>
+      </ion-list>
+    </ion-card>
+
+    <ion-button color="tertiary" expand="block" shape="round" size="large" routerLink="/mapa" class="map-button">
+      <ion-icon name="map-outline" slot="start"></ion-icon>
+      {{ 'IR_MAPA' | translate }}
+    </ion-button>
+
+  </div>
+
+</ion-content>

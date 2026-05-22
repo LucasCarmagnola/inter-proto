@@ -1,3 +1,33 @@
+<app-splash></app-splash>
+
 <ion-app>
-  <ion-router-outlet></ion-router-outlet>
+  <ion-menu contentId="main-content" type="overlay">
+    <ion-header>
+      <ion-toolbar color="primary">
+        <ion-title>{{ 'MENU_TITULO' | translate }}</ion-title>
+      </ion-toolbar>
+    </ion-header>
+    
+    <ion-content>
+      <ion-list>
+        <ion-menu-toggle auto-hide="false">
+          
+          <ion-item routerLink="/inicio" routerDirection="root" button>
+            {{ 'MENU_INICIO' | translate }}
+          </ion-item>
+          
+          <ion-item routerLink="/mapa" routerDirection="root" button>
+            {{ 'MENU_MAPA' | translate }}
+          </ion-item>
+          
+          <ion-item button>
+            {{ 'MENU_PERFIL' | translate }}
+          </ion-item>
+
+        </ion-menu-toggle>
+      </ion-list>
+    </ion-content>
+  </ion-menu>
+
+  <ion-router-outlet id="main-content"></ion-router-outlet>
 </ion-app>

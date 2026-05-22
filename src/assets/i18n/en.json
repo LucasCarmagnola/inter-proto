@@ -1,0 +1,19 @@
+{
+  "TITULO": "My Prototype",
+  "IR_MAPA": "Go to map",
+  "MAPA_TITULO": "Global Map",
+  "PAIS_DETECTADO": "Country Detected",
+  "TOCA_EL_MAPA": "Tap a country on the map",
+  "IDIOMA_ACTUAL": "Language changed to",
+  "MENU_TITULO": "Main Menu",
+  "MENU_INICIO": "Home",
+  "MENU_MAPA": "Global Map",
+  "MENU_PERFIL": "My Profile",
+  "VOLVER": "Back",
+  "APP_TITULO": "InterProto",
+  "BIENVENIDO": "Internationalization Prototype",
+  "EXPLICACION": "This application demonstrates dynamic language switching. The interface will automatically translate based on the country you tap on the map.",
+  "IDIOMAS_SOPORTADOS": "Supported Languages",
+  "IDIOMAS_LINEA_1": "Spanish, English, Portuguese",
+  "IDIOMAS_LINEA_2": "German, French, Russian"
+}

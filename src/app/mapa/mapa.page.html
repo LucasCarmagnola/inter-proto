@@ -1,0 +1,27 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button [text]="'VOLVER' | translate" defaultHref="/inicio"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ 'MAPA_TITULO' | translate }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  
+  <div id="mapId" class="map-container"></div>
+
+  <div class="floating-panel">
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title *ngIf="paisNombre">{{ 'PAIS_DETECTADO' | translate }}: <strong>{{ paisNombre }}</strong></ion-card-title>
+        <ion-card-title *ngIf="!paisNombre">{{ 'TOCA_EL_MAPA' | translate }}</ion-card-title>
+      </ion-card-header>
+      
+      <ion-card-content *ngIf="idiomaDetectado">
+        <p>{{ 'IDIOMA_ACTUAL' | translate }}: <strong>{{ idiomaDetectado | uppercase }}</strong></p>
+      </ion-card-content>
+    </ion-card>
+  </div>
+
+</ion-content>

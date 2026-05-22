@@ -35,3 +35,68 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
+
+@import "leaflet/dist/leaflet.css";
+
+
+/* ======================================================
+   TEMA GLOBAL "INTERPROTO" (Corrección Definitiva)
+   ====================================================== */
+
+/* 1. Fondos Generales */
+:root, html, body {
+  --ion-background-color: #152336 !important;
+  --ion-text-color: #ffffff !important;
+}
+
+ion-content, ion-menu {
+  --background: #152336 !important;
+  --color: #ffffff !important;
+}
+
+/* 2. Barra Superior */
+ion-toolbar {
+  --background: #1e3c72 !important;
+  --color: #ffffff !important;
+  --ion-color-base: #1e3c72 !important;
+}
+
+/* 3. Color Naranja "Coral" para Botones */
+:root {
+  --ion-color-tertiary: #ff6b6b;
+  --ion-color-tertiary-rgb: 255,107,107;
+  --ion-color-tertiary-contrast: #ffffff;
+}
+
+/* ======================================================
+   🔥 LOS ARREGLOS NUEVOS
+   ====================================================== */
+
+/* 4. EL FIX DEL MENÚ Y LAS LISTAS */
+/* Atacamos la variable interna de Ionic y el fondo base a la vez */
+ion-list, ion-item {
+  --background: transparent !important;
+  --ion-item-background: transparent !important;
+  background: transparent !important;
+  --color: #ffffff !important;
+}
+
+/* 5. EL FIX DE LA TARJETA DEL MAPA (Lectura perfecta) */
+/* Azul marino al 90% de opacidad + un difuminado tipo Apple + un bordecito sutil */
+ion-card {
+  --background: rgba(21, 35, 54, 0.95) !important; 
+  backdrop-filter: blur(10px); 
+  -webkit-backdrop-filter: blur(10px); /* Soporte para Safari/iOS */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4) !important;
+}
+
+
+h1, h2, h3, h4, h5, h6, p, span, div, ion-title {
+  color: #ffffff !important;
+}
+
+/* Excepción: Si algún texto adentro de las tarjetas necesita ser más suave */
+.hero-description {
+  color: rgba(255, 255, 255, 0.8) !important;
+}

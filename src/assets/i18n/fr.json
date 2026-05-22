@@ -1,0 +1,19 @@
+{
+  "TITULO": "Mon Prototype",
+  "IR_MAPA": "Aller à la carte",
+  "MAPA_TITULO": "Carte Mondiale",
+  "PAIS_DETECTADO": "Pays Détecté",
+  "TOCA_EL_MAPA": "Appuyez sur un pays sur la carte",
+  "IDIOMA_ACTUAL": "Langue changée en",
+  "MENU_TITULO": "Menu Principal",
+  "MENU_INICIO": "Accueil",
+  "MENU_MAPA": "Carte Mondiale",
+  "MENU_PERFIL": "Mon Profil",
+  "VOLVER": "Retour",
+  "APP_TITULO": "InterProto",
+  "BIENVENIDO": "Prototype d'Internationalisation",
+  "EXPLICACION": "Cette application démontre le changement dynamique de langue. L'interface sera automatiquement traduite en fonction du pays sur lequel vous appuyez sur la carte.",
+  "IDIOMAS_SOPORTADOS": "Langues Prises en Charge",
+  "IDIOMAS_LINEA_1": "Espagnol, Anglais, Portugais",
+  "IDIOMAS_LINEA_2": "Allemand, Français, Russe"
+}
